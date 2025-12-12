@@ -23,8 +23,7 @@ h1 {
 
 .galeriaHeroGrid {
     display: grid;
-    grid-template-areas: 
-    "a b c";
+    grid-template-columns: repeat(3,1fr);
     gap: 1rem;
 }
 
@@ -42,12 +41,16 @@ h1 {
     border-radius: 20px;
 }
 
-.galeriaSzoveg {
+.galeriaSzoveg,
+.versekSzoveg {
     max-width: 500px;
     border-left: 1px black solid;
     border-top: 1px black solid;
     padding: 1rem;
     text-align: justify;
+}
+.versekSzoveg{
+    text-align: left;
 }
 
 footer {
@@ -81,10 +84,12 @@ div.jobbraDontott {
 div.balraDontott {
     transform: rotate(-8deg);
 }
+.tableContainer{
+    margin-inline: 1rem;
+}
 table{
     border-collapse: collapse;
     margin-top: 1.5rem;
-    margin-inline: .5rem;
     width: 100%;
 }
 thead,tbody
@@ -98,4 +103,31 @@ tr:nth-child(odd){
 .osszesKep{
     min-width: 200px;
     margin-inline: 1rem;
+}
+@media (max-width:1200px) {
+    .galeriaHeroGrid{
+        grid-template-columns: 1fr;
+    }
+    .galeriaSzoveg{
+        border: none;
+        margin: auto;
+    }
+    .menu{
+        min-width: none;
+        max-width: 1px;
+        margin: auto;
+    }
+    .menuPont{
+        width: 100%;
+    }
+    .tartalom{
+        margin-inline: 5vw;
+    }
+    .tableContainer{
+        margin: 0px;
+    }
+    .versekSzoveg{
+        border: none;
+        margin: auto;
+    }
 }
