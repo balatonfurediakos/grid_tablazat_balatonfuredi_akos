@@ -1,0 +1,101 @@
+body {
+    background-image: url("kepek/hatter.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.tartalom {
+    margin-top: 0px;
+    margin-inline: 10vw;
+    background-color: white;
+    min-height: 60vh;
+}
+
+header {
+    padding: 2rem;
+    background-image: url("kepek/fejlec.jpg");
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.galeriaHeroGrid {
+    display: grid;
+    grid-template-areas: 
+    "a b c";
+    gap: 1rem;
+}
+
+.menu {
+    padding: 0px;
+    margin-top: 1rem;
+    min-width: 200px;
+}
+
+.menuPont {
+    text-align: center;
+    margin: 4px;
+    padding: .5rem;
+    background-color: rgb(52, 172, 251);
+    border-radius: 20px;
+}
+
+.galeriaSzoveg {
+    max-width: 500px;
+    border-left: 1px black solid;
+    border-top: 1px black solid;
+    padding: 1rem;
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+    margin: 0px;
+    padding: .5rem;
+    background-color: rgb(52, 172, 251);
+}
+
+div.polaroid {
+    padding: 5px 5px 10px 5px;
+    border: 1px solid #BFBFBF;
+    background-color: white;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+img {
+    width: 100%;
+}
+
+.kepGrid {
+    margin-block: 3rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+div.jobbraDontott {
+    transform: rotate(7deg);
+}
+
+div.balraDontott {
+    transform: rotate(-8deg);
+}
+table{
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    margin-inline: .5rem;
+    width: 100%;
+}
+thead,tbody
+tr:nth-child(even) {
+    background-color: rgb(172, 236, 255);
+}
+tbody
+tr:nth-child(odd){
+    border-block: 2px blue solid;
+}
+.osszesKep{
+    min-width: 200px;
+    margin-inline: 1rem;
+}
